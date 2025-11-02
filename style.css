@@ -1,0 +1,407 @@
+body {
+            margin: 0;
+            font-family: 'Montserrat', san-serif;
+            background: #9cf7c2;
+            background: radial-gradient(circle, rgba(156, 247, 194, 1) 0%, rgba(148, 187, 233, 1) 100%);
+            
+            
+        }
+        header {
+            background-color: rgb(255, 255, 255,0.5);
+            display: flex;
+            justify-content:flex-start;
+            align-items: center;
+            padding: 0px 30px;
+            border-bottom-style: solid;
+            border-width: 1px;
+            border-color: #aeacac;
+        }
+        ul{
+            list-style: none;
+            margin-left: auto;
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+        ul li {
+            display: inline-block;
+            position: relative;
+        }
+        ul li a {
+            display: block;
+            padding: 20px 25px;
+            text-decoration: none;
+            color: black;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        ul li ul.dropdown li {
+            display: block;
+        }
+        ul li ul.dropdown {
+            width: 100%;
+            background: rgb(255, 255, 255, 0.9);
+            position: absolute;
+            z-index: 100;
+            display: none;
+            border-radius: 5%;
+            text-align: center;
+            margin-top: 5px;
+        }
+
+        ul li a:hover {
+            font-weight: bold;
+        }
+        ul li:hover ul.dropdown {
+            display: block;
+        }
+
+        .logo img {
+            width: 60px;
+        }
+
+        /*HOME ---------------------------------------------------------------*/
+
+        
+        
+        .slide1 {
+            display: flex;
+            background-color: rgb(255, 255, 255,0.4);
+            width: 1000px;  
+            min-height: 700px;                             
+            box-shadow:  0 0 5px;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 5%;
+            margin-bottom: 5%;
+            justify-content: center;
+            
+            
+                    
+        }
+
+        .Intro_text {
+            margin-top: 50px;
+            margin-bottom: 0px;
+            
+        }
+        
+        .Line1 h1 {
+            
+            font-size: 30px;
+            margin-top: 5% ;
+            margin-bottom: 0;
+            padding-left: 10%;
+        }
+        .Line2 h1 {
+            font-size: 50px;
+            margin-top: 0px;
+            margin-bottom: 0px;
+            padding-left: 10%;
+            
+
+            
+        }
+
+        .Line3 p {
+            font-size: 15px;
+            margin-top: 0px;
+            padding-left: 10% ;
+            padding-right: 10%;
+            color: rgb(67, 67, 67);
+            
+        }
+        
+
+        .my_image {
+            width: 50%;
+            height: 50%;
+            border-radius: 50%;
+        
+            
+        }
+
+        /* FOR CV --------------------------------------------*/
+
+        .container-cv {
+            display: flex;
+            background-color: rgb(255, 255, 255, 0.2);
+            width: 800px;                   
+            min-height: 1000px;            
+            box-shadow: 0 0 10px ;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 40px;
+        
+            
+        }
+
+        .left-sidebar {
+            background-color: rgb(174, 172, 172,0.4);
+            width: 30%;
+            padding: 2%;
+            text-decoration: none;
+    
+            
+        }
+
+        .name {
+            margin-bottom: 50px;
+        }
+
+        .name h1 {
+            margin-bottom: 0px;
+            text-align: center;
+
+        }
+        .name p {
+            margin-top: 0px;
+            font-size: small;
+            text-align: center;
+        }
+
+
+        .contact {
+            margin-bottom: 30px;
+            margin-top: 80px;
+
+        }
+        .contact h1 {
+            text-decoration: none;
+            font-size: large;
+            margin-bottom: 5px;
+
+        }
+
+        .contact p {
+            margin-bottom: 0px;
+            margin-top: 0px;
+            font-size: 14px;
+            padding-left: 10px;
+        }
+
+        .skill h1 {
+            text-decoration: none;
+            font-size: large;
+            margin-bottom: 5px;
+            margin-top: 50px;
+
+        }
+
+        .skill li {
+            font-size: medium;
+
+        }
+        .left-sidebar img {
+                    border-radius: 50%;
+                    max-width: 200px;
+            
+                }
+
+
+
+/* _________________________side planel ________________*/
+
+
+
+
+
+
+        .right-sidebar {
+            padding-left: 20px;
+        }
+
+
+        .Education h1{
+            margin-bottom: 0px;
+            margin-top: 10%;
+            font-size: x-large;
+        }
+
+        .Education h3{
+            margin-top: 10px;
+            margin-bottom: 2px;
+            padding-left: 10px;
+            color: rgb(42, 39, 39);
+        }
+        .Education p {
+            margin-top: 10px;
+            margin-bottom: 2px;
+            padding-left: 10px;
+            color: rgb(42, 39, 39);
+        }
+
+        .Organization h1 {
+            margin-bottom: 0px;
+            margin-top:60px;
+            font-size: x-large;
+        }
+        .Organization h3 {
+            margin-top: 10px;
+            margin-bottom: 2px;
+            padding-left: 10px;
+            color: rgb(42, 39, 39);
+        }
+
+        .Organization p {
+            margin-top: 10px;
+            margin-bottom: 2px;
+            padding-left: 10px;
+            color: rgb(42, 39, 39);
+        }
+
+        .Achievement h1 {
+            margin-bottom: 0px;
+            margin-top:60px;
+            font-size: x-large;
+        }
+        
+        .Achievement h3 {
+            margin-top: 10px;
+            margin-bottom: 0px;
+            padding-left: 10px;
+            color: rgb(42, 39, 39);
+        }
+
+        .Achievement ul {
+            margin-top: 2px;
+            color: rgb(49, 47, 47);
+        }
+
+/* ------------------------- About Me ---------------------------------------*/
+.favorites-container {
+
+}
+
+.favs {
+    display: flex;
+
+}
+
+ .music {
+            margin: auto;
+            background-color: rgb(255, 255, 255, 0.3);
+            width: 90%;                   
+            min-height: 50px ;            
+            box-shadow: 0 0 px ;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px;
+            
+            justify-content: center;
+            
+            
+        }
+.music img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+ .food {
+             margin: auto;
+            background-color: rgb(255, 255, 255, 0.3);
+            width: 90%;                   
+            min-height: 50px ;            
+            box-shadow: 0 0 px ;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px; 
+            
+            
+        }
+.food img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+ .movie {
+             margin: auto;
+            background-color: rgb(255, 255, 255, 0.3);
+            width: 90%;                   
+            min-height: 50px ;            
+            box-shadow: 0 0 px ;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px; 
+            
+            
+        }
+.movie img {
+    width: 200px;
+    border-radius: 10px;
+}
+ .game {
+             margin: auto;
+            background-color: rgb(255, 255, 255, 0.3);
+            width: 90%;                   
+            min-height: 50px ;            
+            box-shadow: 0 0 px ;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px; 
+            
+            
+        }
+.game img{
+    width: 200px;
+    border-radius: 10px;
+}
+
+.column-container {
+    display: flex;
+
+}
+
+.hobbies {
+    margin-left: 5%;
+    margin-right: 2.5%;
+    display: block;
+    min-height: 200px;
+}
+.objectives {
+    margin-right: 5%;
+    min-height: 200px;
+}
+
+.tecpics img {
+    width: 500px;
+    border-radius: 10px;
+    margin-left: 5%;
+    margin-bottom: 5%;
+
+}
+
+.tecpics p {
+    margin: 5%;
+}
+
+.apsci img {
+    width: 400px;
+    border-radius: 10px;
+    margin-left: 5%;
+    margin-bottom: 5%;
+
+}
+
+.apsci p {
+    margin: 5%;
+}
+
+.apsci {
+    margin-bottom: 5%;
+}
+
+.gallery {
+    padding-left: 5%;
+}
+
+.family img {
+    width: 300px;
+    margin:;
+    padding-left:;
+}
+
+.family p {
+    margin: 5%;
+
+}
